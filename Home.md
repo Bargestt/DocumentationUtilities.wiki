@@ -13,6 +13,9 @@
      - NativeClassTooltip - Native Class Description
 3. Optionally setup link. Usually, it is a reference to Class or direct HTTP link
    - It's recommended that all links are handled through Settings and FHintStruct contains data to be used as key only
+   - Current link actions
+     - Open URL
+     - Open Asset
 ![image](https://github.com/Bargestt/DocumentationUtilities/assets/13734283/2cb2cb81-b649-472e-85ea-1be8aba420fd)
 
 
