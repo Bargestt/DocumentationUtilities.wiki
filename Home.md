@@ -1,6 +1,6 @@
     
 
-### Using documentation
+### Getting Started
 1. Simply add HintStruct to any blueprint you wish to document
 ![image](https://github.com/Bargestt/DocumentationUtilities/assets/13734283/fb4536c5-a083-4c87-8848-35dba7e7132c)
 
